@@ -22,6 +22,7 @@ footer{background:#0b1b2c;color:#9bafbf;padding:20px 0;font-size:10px}.footer-in
     object-position: center;
     border-radius: 12px;
     display: block;
-    margin-bottom: 20px;
+    margin: 0 auto 20px auto;
 }
+
 
